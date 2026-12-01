@@ -36,3 +36,7 @@ test("non-FAQ Indian market copy covers NSE, BSE, and MCX", () => {
   assert.match(nonFaqPage, /NSE\/BSE\/MCX equity/);
   assert.match(nonFaqPage, /NSE\/BSE\/MCX prices/);
 });
+
+test("crypto market copy identifies Binance as its source", () => {
+  assert.match(page, /crypto markets work through Binance with no account at all/);
+});

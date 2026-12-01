@@ -28,6 +28,13 @@ test('Terms version and sync restore limitations are explicit', () => {
     assert.match(read(name), /Generated (?:signals|scan results)/);
   }
 });
+
+test('Terms identify market-data sources without implying endorsement', () => {
+  const terms = read('terms-and-conditions');
+  assert.match(terms, /crypto market data is sourced through Binance/);
+  assert.match(terms, /supports connections to Upstox and FYERS/);
+  assert.match(terms, /not affiliated with or endorsing NivCraft/);
+});
 for (const name of ['privacy-policy', 'terms-and-conditions', 'delete-account']) {
   test(`${name} discloses retained access history and confirmed cancellation`, () => {
     const text = read(name);
