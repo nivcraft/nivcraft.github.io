@@ -127,6 +127,12 @@
   .faq details[open] summary::after{content:"\2013"}
   .faq details p{margin:0 0 14px; font-size:14px; color:var(--muted)}
 
+  .integrations{display:grid; gap:24px; max-width:60ch}
+  .integration-category h3{margin:0 0 4px; font-size:1rem}
+  .integration-category p,
+  .integration-category ul{margin:0; color:var(--muted)}
+  .integration-category ul{padding-left:20px}
+
   footer.site{border-top:1px solid var(--border); padding:34px 0 48px; color:var(--muted); font-size:13.5px}
   footer.site .frow{display:flex; flex-wrap:wrap; gap:8px 22px; align-items:center; justify-content:space-between}
   footer.site a{color:var(--muted)}
@@ -289,7 +295,7 @@
     <div class="wrap">
       <h2>Connect your broker</h2>
       <p class="sub">
-        Connect your Indian brokerage account through its official OAuth flow for live NSE equity,
+        Connect your Indian brokerage account through its official OAuth flow for live NSE/BSE/MCX equity,
         F&amp;O and option-chain data. Data is fetched with your own credentials and is never shared
         with other users. The connection is optional, and crypto markets work with no account at all.
       </p>
@@ -304,7 +310,7 @@
       <h2>How it works</h2>
       <ol class="steps">
         <li><b>Sign in with Google</b> &mdash; your account keeps your watchlists and history.</li>
-        <li><b>Connect an Indian broker</b> (optional) for live NSE prices &mdash; crypto works out of the box.</li>
+        <li><b>Connect an Indian broker</b> (optional) for live NSE/BSE/MCX prices &mdash; crypto works out of the box.</li>
         <li><b>Build a watchlist</b> of the instruments you want to follow.</li>
         <li><b>Place simulated trades</b> and track how your ideas perform over time.</li>
       </ol>
@@ -371,6 +377,31 @@
           <p>NivCraft is available on Google Play &mdash;
              <a href="https://play.google.com/store/apps/details?id=com.nivcraft.app">get the app</a>.</p>
         </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="integrations">
+    <div class="wrap">
+      <h2>Data Integration &amp; Technology Providers</h2>
+      <div class="integrations">
+        <div class="integration-category">
+          <h3>Charting</h3>
+          <p>Charts powered by <a href="https://www.tradingview.com/">TradingView</a></p>
+        </div>
+        <div class="integration-category">
+          <h3>India Data Integrations</h3>
+          <ul>
+            <li><a href="https://upstox.com/">Upstox</a></li>
+            <li><a href="https://fyers.in/">FYERS</a></li>
+          </ul>
+        </div>
+        <div class="integration-category">
+          <h3>Crypto Data Integration</h3>
+          <ul>
+            <li><a href="https://www.binance.com/">Binance</a></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
