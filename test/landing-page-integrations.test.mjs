@@ -13,6 +13,7 @@ test("landing page lists the attributed integration providers below the FAQ", ()
   assert.ok(integrationsStart > faqStart);
   assert.ok(footerStart > integrationsStart);
   assert.match(page, /<h2>Data Integration &amp; Technology Providers<\/h2>/);
+  assert.doesNotMatch(page, /<h3>Charting<\/h3>/);
   assert.match(page, /Charts powered by <a href="https:\/\/www\.tradingview\.com\/" target="_blank" rel="noopener noreferrer">TradingView<\/a>/);
   assert.match(page, /<a href="https:\/\/upstox\.com\/" target="_blank" rel="noopener noreferrer">Upstox<\/a>/);
   assert.match(page, /<a href="https:\/\/fyers\.in\/" target="_blank" rel="noopener noreferrer">FYERS<\/a>/);
