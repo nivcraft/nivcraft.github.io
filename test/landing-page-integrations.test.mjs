@@ -13,10 +13,20 @@ test("landing page lists the attributed integration providers below the FAQ", ()
   assert.ok(integrationsStart > faqStart);
   assert.ok(footerStart > integrationsStart);
   assert.match(page, /<h2>Data Integration &amp; Technology Providers<\/h2>/);
-  assert.match(page, /Charts powered by <a href="https:\/\/www\.tradingview\.com\/">TradingView<\/a>/);
-  assert.match(page, /<a href="https:\/\/upstox\.com\/">Upstox<\/a>/);
-  assert.match(page, /<a href="https:\/\/fyers\.in\/">FYERS<\/a>/);
-  assert.match(page, /<a href="https:\/\/www\.binance\.com\/">Binance<\/a>/);
+  assert.match(page, /Charts powered by <a href="https:\/\/www\.tradingview\.com\/" target="_blank" rel="noopener noreferrer">TradingView<\/a>/);
+  assert.match(page, /<a href="https:\/\/upstox\.com\/" target="_blank" rel="noopener noreferrer">Upstox<\/a>/);
+  assert.match(page, /<a href="https:\/\/fyers\.in\/" target="_blank" rel="noopener noreferrer">FYERS<\/a>/);
+  assert.match(page, /<a href="https:\/\/www\.binance\.com\/" target="_blank" rel="noopener noreferrer">Binance<\/a>/);
+});
+
+test("external links open safely in a new tab", () => {
+  const externalLinks = [...page.matchAll(/<a\b(?=[^>]*\bhref="(?:https?:\/\/|mailto:))[^>]*>/g)];
+
+  assert.ok(externalLinks.length > 0);
+  for (const [link] of externalLinks) {
+    assert.match(link, /target="_blank"/);
+    assert.match(link, /rel="noopener noreferrer"/);
+  }
 });
 
 test("non-FAQ Indian market copy covers NSE, BSE, and MCX", () => {
