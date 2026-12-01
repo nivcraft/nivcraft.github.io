@@ -31,7 +31,7 @@ Live paper wallets, pending orders, positions, generated signal histories, backt
 
 Market data may come from connected brokers or other providers and may be delayed, incomplete, unavailable, adjusted, or incorrect. Simulated fills, charges, margin, liquidity, slippage, taxes, corporate actions, contract specifications, expiries, funding, and execution assumptions can differ materially from live markets. Coin Spot and Coin Futures are educational simulations only and are not cryptocurrency custody, exchange, derivative, or trading services. You must not rely on NivCraft as the sole source for a real transaction, compliance obligation, valuation, or emergency decision.
 
-Where enabled, crypto market data is sourced through Binance. Indian market data available through a user-connected broker is sourced through the selected broker; NivCraft supports connections to Upstox and FYERS. These providers are independent, subject to their own terms and availability, and are not affiliated with or endorsing NivCraft.
+Where enabled, crypto market data is sourced through a configured market-data provider. Indian market data available through a user-connected broker is sourced through the selected broker; NivCraft supports connections to Upstox and FYERS. These providers are independent, subject to their own terms and availability, and are not affiliated with or endorsing NivCraft.
 
 We may change simulation assumptions to improve realism. Historical results may change when calculation rules or corrected data are applied.
 
