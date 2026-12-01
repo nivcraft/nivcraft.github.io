@@ -31,7 +31,7 @@ test('Terms version and sync restore limitations are explicit', () => {
 
 test('Terms identify market-data sources without implying endorsement', () => {
   const terms = read('terms-and-conditions');
-  assert.match(terms, /crypto market data is sourced through Binance/);
+  assert.match(terms, /crypto market data is sourced through a configured market-data provider/);
   assert.match(terms, /supports connections to Upstox and FYERS/);
   assert.match(terms, /not affiliated with or endorsing NivCraft/);
 });

@@ -17,7 +17,6 @@ test("landing page lists the attributed integration providers below the FAQ", ()
   assert.match(page, /Charts powered by <a href="https:\/\/www\.tradingview\.com\/" target="_blank" rel="noopener noreferrer">TradingView<\/a>/);
   assert.match(page, /<a href="https:\/\/upstox\.com\/" target="_blank" rel="noopener noreferrer">Upstox<\/a>/);
   assert.match(page, /<a href="https:\/\/fyers\.in\/" target="_blank" rel="noopener noreferrer">FYERS<\/a>/);
-  assert.match(page, /<a href="https:\/\/www\.binance\.com\/" target="_blank" rel="noopener noreferrer">Binance<\/a>/);
 });
 
 test("external links open safely in a new tab", () => {
@@ -37,6 +36,6 @@ test("non-FAQ Indian market copy covers NSE, BSE, and MCX", () => {
   assert.match(nonFaqPage, /NSE\/BSE\/MCX prices/);
 });
 
-test("crypto market copy identifies Binance as its source", () => {
-  assert.match(page, /crypto markets work through Binance with no account at all/);
+test("crypto market copy remains available without a broker account", () => {
+  assert.match(page, /crypto markets are available with no account at all/);
 });
